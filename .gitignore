@@ -1,0 +1,10 @@
+# ビルド成果物・一時ファイル
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+TestResults/
+*.db
+*.log
